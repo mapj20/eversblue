@@ -16,6 +16,8 @@ assets/         → favicon e imágenes optimizadas
 3. En 1–2 minutos queda en `https://<usuario>.github.io/eversblue-landing/`.
 
 ## Usar el dominio www.eversbluerestoration.com
+Ya configurado (4 de diciembre de 2026, DNS en IONOS). Pasos de referencia:
+
 1. En **Settings → Pages → Custom domain** escribir `www.eversbluerestoration.com` (GitHub crea el archivo `CNAME`).
 2. En el proveedor del dominio (DNS):
    - Registro **CNAME**: `www` → `<usuario>.github.io`
