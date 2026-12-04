@@ -54,7 +54,7 @@
       <a href="#contact" data-en="Contact" data-es="Contacto">Contact</a>
     </nav>
     <div class="header__actions">
-      <button class="lang" id="langBtn" type="button" aria-label="Cambiar idioma / Change language">ES</button>
+      <button class="lang" id="langBtn" type="button" lang="es">Español</button>
       <a class="btn btn--sm btn--primary" href="tel:+12032982089" aria-label="Call 203-298-2089" data-aria-en="Call 203-298-2089" data-aria-es="Llamar al 203-298-2089">
         <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-phone"/></svg><span>203-298-2089</span>
       </a>
@@ -124,7 +124,8 @@
         <p data-en="Fallen tree on your house? We secure the structure and repair it." data-es="¿Le cayó un árbol a su casa? Aseguramos la estructura y la reparamos.">Fallen tree on your house? We secure the structure and repair it.</p></article>
       <article class="card reveal"><div class="card__icon"><svg viewBox="0 0 24 24"><use href="#i-siding"/></svg></div>
         <h3 data-en="Siding &amp; Exteriors" data-es="Revestimiento y exteriores">Siding &amp; Exteriors</h3>
-        <p data-en="Siding repair and replacement that protects and refreshes your home." data-es="Reparación y reemplazo de revestimiento que protege y renueva su casa.">Siding repair and replacement that protects and refreshes your home.</p></article>
+        <p data-en="Siding repair and replacement that protects and refreshes your home." data-es="Reparación y reemplazo de revestimiento que protege y renueva su casa.">Siding repair and replacement that protects and refreshes your home.</p>
+        <a class="card__more" href="#siding" data-en="See siding colors →" data-es="Ver colores de siding →">See siding colors →</a></article>
       <article class="card reveal"><div class="card__icon"><svg viewBox="0 0 24 24"><use href="#i-gutter"/></svg></div>
         <h3 data-en="Gutters" data-es="Canaletas">Gutters</h3>
         <p data-en="Gutter installation and repair to keep water away from your home." data-es="Instalación y reparación de canaletas para alejar el agua de su casa.">Gutter installation and repair to keep water away from your home.</p></article>
@@ -133,6 +134,43 @@
         <p data-en="Call us and tell us what happened. We'll guide you." data-es="Llámenos y cuéntenos qué pasó. Le orientamos.">Call us and tell us what happened. We'll guide you.</p>
         <span class="card__link">203-298-2089 →</span>
       </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SIDING (galería de colores) ============ -->
+<section class="section siding" id="siding">
+  <div class="container">
+    <header class="section__head reveal">
+      <p class="eyebrow" data-en="Siding colors" data-es="Colores de siding">Siding colors</p>
+      <h2 data-en="Choose your color" data-es="Elija su color">Choose your color</h2>
+      <p data-en="Vinyl siding in a range of colors to protect and refresh the outside of your home." data-es="Revestimiento de vinilo (siding) en varios colores para proteger y renovar el exterior de su casa.">Vinyl siding in a range of colors to protect and refresh the outside of your home.</p>
+    </header>
+    <div class="siding__viewer reveal">
+      <div class="siding__stage" role="img" aria-labelledby="sidingName">
+        <img class="is-active" src="assets/img/siding/navy.jpg" alt="" loading="lazy" width="736" height="648">
+        <img src="assets/img/siding/brown.jpg" alt="" loading="lazy" width="736" height="648">
+        <img src="assets/img/siding/taupe.jpg" alt="" loading="lazy" width="736" height="648">
+        <img src="assets/img/siding/red.jpg" alt="" loading="lazy" width="736" height="648">
+        <img src="assets/img/siding/terracotta.jpg" alt="" loading="lazy" width="736" height="648">
+        <img src="assets/img/siding/green.jpg" alt="" loading="lazy" width="736" height="648">
+        <img src="assets/img/siding/light-gray.jpg" alt="" loading="lazy" width="736" height="648">
+        <img src="assets/img/siding/slate.jpg" alt="" loading="lazy" width="736" height="648">
+      </div>
+      <div class="siding__panel">
+        <p class="siding__current"><span data-en="Color:" data-es="Color:">Color:</span> <b id="sidingName" aria-live="polite">Navy Blue</b></p>
+        <div class="swatches" role="group" aria-label="Siding colors" data-aria-en="Siding colors" data-aria-es="Colores de siding">
+          <button class="swatch is-active" type="button" aria-pressed="true" style="--c:#0c1a3a"><span data-en="Navy Blue" data-es="Azul marino">Navy Blue</span></button>
+          <button class="swatch" type="button" aria-pressed="false" style="--c:#6c432e"><span data-en="Brown" data-es="Café">Brown</span></button>
+          <button class="swatch" type="button" aria-pressed="false" style="--c:#7a7067"><span data-en="Taupe" data-es="Arena">Taupe</span></button>
+          <button class="swatch" type="button" aria-pressed="false" style="--c:#7a2826"><span data-en="Red" data-es="Rojo">Red</span></button>
+          <button class="swatch" type="button" aria-pressed="false" style="--c:#ac4b27"><span data-en="Terracotta" data-es="Terracota">Terracotta</span></button>
+          <button class="swatch" type="button" aria-pressed="false" style="--c:#49583c"><span data-en="Green" data-es="Verde">Green</span></button>
+          <button class="swatch" type="button" aria-pressed="false" style="--c:#b2b3b4"><span data-en="Light Gray" data-es="Gris claro">Light Gray</span></button>
+          <button class="swatch" type="button" aria-pressed="false" style="--c:#50545c"><span data-en="Slate Gray" data-es="Gris pizarra">Slate Gray</span></button>
+        </div>
+        <p class="siding__note" data-en="Colors on screen are approximate." data-es="Los colores en pantalla son aproximados.">Colors on screen are approximate.</p>
+      </div>
     </div>
   </div>
 </section>

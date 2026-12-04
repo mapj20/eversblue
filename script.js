@@ -28,9 +28,12 @@ function setLang(lang) {
   document.querySelectorAll('[data-aria-en]').forEach(el => {
     el.setAttribute('aria-label', lang === 'en' ? el.dataset.ariaEn : el.dataset.ariaEs);
   });
-  langBtn.textContent = lang === 'en' ? 'ES' : 'EN';
+  // El botón muestra el idioma al que se cambia, con la palabra completa
+  langBtn.textContent = lang === 'en' ? 'Español' : 'English';
+  langBtn.lang = lang === 'en' ? 'es' : 'en';
   try { localStorage.setItem('lang', lang); } catch (e) {}
   splitTagline();
+  syncSidingName();
 }
 let saved = 'en';
 try { saved = localStorage.getItem('lang') || (navigator.language.startsWith('es') ? 'es' : 'en'); } catch (e) {}
@@ -90,6 +93,22 @@ const io = new IntersectionObserver(entries => {
   });
 }, { threshold: 0.12 });
 document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+// Galería de colores de siding: cada muestra cambia la foto grande
+function syncSidingName() {
+  const active = document.querySelector('.swatch.is-active');
+  document.getElementById('sidingName').textContent = active.textContent.trim();
+}
+const swatches = [...document.querySelectorAll('.swatch')];
+const sidingImgs = [...document.querySelectorAll('.siding__stage img')];
+swatches.forEach((btn, i) => btn.addEventListener('click', () => {
+  swatches.forEach((b, j) => {
+    b.classList.toggle('is-active', i === j);
+    b.setAttribute('aria-pressed', i === j);
+  });
+  sidingImgs.forEach((img, j) => img.classList.toggle('is-active', i === j));
+  syncSidingName();
+}));
 
 // Marcar en el menú la sección que se está viendo
 const navLinks = [...nav.querySelectorAll('a[href^="#"]')];
